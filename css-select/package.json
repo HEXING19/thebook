@@ -50,7 +50,7 @@
   "dependencies": {
     "boolbase": "~1.0.0",
     "css-what": "2.1",
-    "domutils": "1.5.1",
+    "domutils": "4.1.0",
     "nth-check": "~1.0.1"
   },
   "description": "a CSS selector compiler/engine",
